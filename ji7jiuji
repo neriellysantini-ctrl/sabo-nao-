@@ -10,7 +10,7 @@ def typewriter(lines, default_char_delay=0.08, default_line_delay=0.5):
             line_delay = default_line_delay
             for segment in line:
                 if len(segment) == 2:
-                    text, color = segment
+                    text, color = segment 
                     char_delay = default_char_delay
                 elif len(segment) == 3:
                     text, color, char_delay = segment
